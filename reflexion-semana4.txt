@@ -1,0 +1,8 @@
+Es importante que las comunidades o iniciativas ciudadanas puedan construir herramientas tecnológicas propias 
+utilizando tecnologías abiertas como Node.js porque pueden ser usadas como medio de comunicación y participación
+en las diferentes comunidades, un espacio donde se pueda hablar y ser escuchado. En este canal se puede recibir
+propuestas, sugerencias y avisos para la comunidad. Todo esto tiene que tener una primera respuesta para que
+la gente sienta que se la esta escuchando y que no se pierda el interés. Además, tiene que tener una narrativa
+digital apropiada a cada sector a la que va dirigida la información ya que no es lo mismo comunicar a 
+jóvenes que a una junta comunal, esta tiene que ser clara, respetuosa y no alarmista llamando a la acción a
+verificar la información. Con esto generando participación, una sana convivencia y a mantener la paz. 
